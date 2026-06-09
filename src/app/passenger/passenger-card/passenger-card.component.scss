@@ -1,0 +1,21 @@
+.fullnameControl {
+    position: relative;
+    padding-left: 12px;   
+    overflow: visible;    
+}
+
+.fullnameControl::after {
+    content: '';
+    width: 15px;
+    height: 15px;
+    background-color: red;
+    position: absolute;
+    top: 50%;            
+    left: -2px;           
+    transform: translateY(-50%); 
+    border-radius: 50%;
+}
+
+.fullnameControl.checkedIn::after {
+    background-color: green;
+}
